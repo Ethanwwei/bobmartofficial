@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOB MART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="icon" type="image/x-icon" href="img/logo web.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/logo web.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/logo web.svg>
+    <link rel="apple-touch-icon" sizes="180x180" href="img/logo web.svg">
+    <link rel="manifest" href="site.webmanifest">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-screen">
+        <div class="loading-container">
+            <img src="img/logo.svg" alt="BOB MART Logo" class="loading-logo">
+            <div class="loading-lines">
+                <div class="line line-1"></div>
+                <div class="line line-2"></div>
+                <div class="line line-3"></div>
+                <div class="line line-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.svg" class="brand-img" alt="BOB MART Logo">
+            </a>
+        </div>
+        
+        <div class="desktop-nav">
+            <a href="index.html" class="active">HOME</a>
+            <a href="characters.html">CHARACTERS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="#">NEWS</a>
+        </div>
+        
+        <div class="desktop-icons">
+            <a href="#" class="desktop-cart" title="Cart">🛒</a>
+            <a href="#" class="desktop-account" title="My Account">👤</a>
+        </div>
+        
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-header">
+            <div class="mobile-icons">
+                <a href="#" class="mobile-cart">🛒</a>
+                <a href="#" class="mobile-account">👤</a>
+            </div>
+            <button class="close-menu">×</button>
+        </div>
+        <nav class="mobile-nav">
+            <a href="index.html">HOME</a>
+            <a href="characters.html">CHARACTERS</a>
+            <a href="about.html">ABOUT</a>
+            <a href="#">NEWS</a>
+        </nav>
+    </div>
+    <section class="slideshow">
+        <div class="slides">
+            <div class="slide active">
+                <img src="img/S1.jpg" alt="Banner 1" class="mobile-img">
+                <img src="img/c1.png" alt="Banner 1" class="desktop-img">
+            </div>
+            <div class="slide">
+                <img src="img/S2.jpg" alt="Banner 2" class="mobile-img">
+                <img src="img/c2.jpg" alt="Banner 2" class="desktop-img">
+            </div>
+            <div class="slide">
+                <img src="img/S3.png" alt="Banner 3" class="mobile-img">
+                <img src="img/c3.jpg" alt="Banner 3" class="desktop-img">
+            </div>
+        </div>
+        <div class="slideshow-indicators">
+            <div class="indicator active" data-slide="0"></div>
+            <div class="indicator" data-slide="1"></div>
+            <div class="indicator" data-slide="2"></div>
+        </div>
+    </section>
+
+    <section class="hot-bob-section" id="products">
+        <h2>HOT BOB NOW</h2>
+        <div class="bob-carousel">
+            <button class="bob-nav bob-prev">◀</button>
+            <div class="bob-container">
+                <div class="bob-slides">
+                    <div class="bob-product filler">
+                        <div class="bob-image">
+                            <img src="img/b4.png" alt="Filler">
+                        </div>
+                    </div>
+                    <div class="bob-product active" data-product="0" data-series="SOFT OBSESSION SERIES" data-price="$50.00">
+                        <div class="bob-image">
+                            <img src="img/b1.png" alt="VOL1 Blind Box">
+                        </div>
+                    </div>
+                    <div class="bob-product side" data-product="1" data-series="THE MANSTERS-Have A Seat Viny!" data-price="$100.00">
+                        <div class="bob-image">
+                            <img src="img/b5.png" alt="VOL2 Blind Box">
+                        </div>
+                    </div>
+                    <div class="bob-product" data-product="2" data-series="CRYBOBO x Powerpuff Girls Series" data-price="$50.00">
+                        <div class="bob-image">
+                            <img src="img/b4.png" alt="VOL3 Blind Box">
+                        </div>
+                    </div>
+                    <div class="bob-product filler">
+                        <div class="bob-image">
+                            <img src="img/b1.png" alt="Filler">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="bob-nav bob-next">▶</button>
+        </div>
+        <div class="bob-info">
+            <h3 class="bob-series" id="bob-series-text">VOL1; SOFT OBSESSION SERIES</h3>
+            <div class="bob-price" id="bob-price-text">$30.00</div>
+            <div class="bob-buttons">
+                <button class="bob-btn buy-now-btn" id="bob-buy-btn">Buy Now</button>
+                <button class="cart-btn" id="bob-cart-btn" title="Add to Cart">🛒</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="characters-section">
+        <h2>CHARACTERS</h2>
+        <a href="characters.html" class="explore-link">EXPLORE SECRETS OF US</a>
+        <div class="characters-carousel">
+            <button class="char-nav char-prev">◀</button>
+            <div class="characters-container">
+                <div class="character-slides">
+                    <div class="character-item filler">
+                        <div class="character-image">
+                            <img src="img/f1.png" alt="Filler">
+                        </div>
+                        <div class="character-name">SWIPE LOOPER</div>
+                    </div>
+                    <div class="character-item active" data-character="1">
+                        <div class="character-image">
+                            <img src="img/f1.png" alt="Character 1">
+                        </div>
+                        <div class="character-name">SWIPE LOOPER</div>
+                    </div>
+                    <div class="character-item side" data-character="2">
+                        <div class="character-image">
+                            <img src="img/f2.png" alt="Character 2">
+                        </div>
+                        <div class="character-name">DREAM HUGGER</div>
+                    </div>
+                    <div class="character-item" data-character="3">
+                        <div class="character-image">
+                            <img src="img/f3.png" alt="Character 3">
+                        </div>
+                        <div class="character-name">??UNKNOWN??</div>
+                    </div>
+                    <div class="character-item filler">
+                        <div class="character-image">
+                            <img src="img/f2.png" alt="Filler">
+                        </div>
+                        <div class="character-name">DREAM HUGGER</div>
+                    </div>
+                </div>
+            </div>
+            <button class="char-nav char-next">▶</button>
+        </div>
+    </section>
+
+    <div class="addiction-warning">
+        <div class="warning-content">
+            <div class="warning-icons">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" class="warning-icon pulse">
+                    <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+                </svg>
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" class="warning-icon pulse-delay">
+                    <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+                </svg>
+            </div>
+            <div class="warning-text">
+                <h3 class="warning-title">⚠️ WARNING ⚠️</h3>
+                <p class="warning-message">-Addiction can grow quietly-</p>
+                <p class="warning-subtitle">Consider your choices mindfully</p>
+            </div>
+            <div class="addiction-effects">
+                <span class="effect-badge">Collection Joy</span>
+                <span class="effect-badge">Mindful Spending</span>
+                <span class="effect-badge">Personal Balance</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p id="modal-message"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="newsletter">
+            <h3>Stay Updated</h3>
+            <p>Subscribe to hear first about our latest blind boxes!</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">→</button>
+            </form>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#products">Characters</a></li>
+                    <li><a href="#collect">About</a></li>
+                    <li><a href="#">News</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Track your order</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Get in touch</h4>
+                <a href="mailto:hello@bobmart.com" class="email-link">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px; vertical-align: middle;">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                    Email us
+                </a>
+                
+                <h4>Follow us</h4>
+                <div class="social-links">
+                    <a href="#" title="Instagram">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" title="X (Twitter)">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                    <a href="#" title="LinkedIn">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 BOB MART. All rights reserved.</p>
+            <p>Designed by ETHAN WEI</p>
+        </div>
+    </footer>
+
+    <script src="Java.js"></script> 
+
+    
+</body>
+</html> 
